@@ -57,7 +57,7 @@ run takes a few minutes.
 
 ## References
 
-The notebook cites its sources in a reference section. The standard textbook on the topic is
+The notebook cites its sources in a reference section. A standard textbook on the topic is
 Gelman, A., Carlin, J. B., Stern, H. S., Dunson, D. B., Vehtari, A., & Rubin, D. B. (2013).
 *Bayesian Data Analysis* (3rd ed.). Chapman & Hall/CRC.
 
@@ -65,5 +65,3 @@ Gelman, A., Carlin, J. B., Stern, H. S., Dunson, D. B., Vehtari, A., & Rubin, D.
 
 - **Code:** [MIT License](LICENSE)
 - **Text and figures:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-
-Please credit the author when reusing the explanations, the pyramid example or the figures.
